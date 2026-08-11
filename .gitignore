@@ -1,0 +1,21 @@
+# Secrets & device identifiers - NEVER commit these
+*.keystore
+*.jks
+*.pem
+*.env
+local.properties
+*debug.keystore
+
+# Gradle / build artifacts
+.gradle/
+build/
+app/build/
+captures/
+*.apk
+*.aab
+
+# Local files
+*.log
+tmp/
+.DS_Store
+*.ovpn
